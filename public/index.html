@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocina Caótica</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="top">
+    <div class="brand">🍳 Cocina Caótica</div>
+    <div class="share">
+      <label for="link">Invita con este link:</label>
+      <input id="link" readonly>
+      <button id="copy" type="button">Copiar</button>
+    </div>
+    <div id="conn" class="pill bad">Conectando…</div>
+  </header>
+
+  <main>
+    <section id="center">
+      <div id="hud">
+        <div id="orders"></div>
+        <div class="stats">
+          <div id="level"></div>
+          <div id="timer">--:--</div>
+          <div id="score">0 pts</div>
+        </div>
+      </div>
+
+      <div id="lobbyBar" class="hidden">
+        <span id="lobbyText"></span>
+        <select id="levelSel" aria-label="Nivel"></select>
+        <button id="startBtn" type="button" class="primary">¡Empezar!</button>
+      </div>
+
+      <div id="game-wrap">
+        <div id="game"></div>
+        <div id="endPanel" class="hidden">
+          <h2>¡Se acabó el tiempo!</h2>
+          <p id="endStats"></p>
+          <div id="endBtns">
+            <button id="againBtn" type="button" class="primary">Jugar otra vez</button>
+            <button id="nextBtn" type="button">Siguiente nivel</button>
+            <button id="lobbyBtn" type="button">Volver a practicar</button>
+          </div>
+          <p id="endWait" class="muted">Esperando a que un jugador elija…</p>
+        </div>
+        <div id="toast"></div>
+      </div>
+    </section>
+
+    <aside id="side">
+      <div id="you"></div>
+      <div class="row">
+        <button id="claimBtn" type="button" class="primary hidden">Quiero jugar</button>
+        <button id="releaseBtn" type="button" class="hidden">Dejar de jugar (mirar)</button>
+      </div>
+      <h3>Jugadores</h3>
+      <ul id="players"></ul>
+      <div id="specs" class="muted"></div>
+      <h3>Controles</h3>
+      <ul class="keys">
+        <li><kbd>WASD</kbd> / <kbd>Flechas</kbd> moverse</li>
+        <li><kbd>Espacio</kbd> agarrar / soltar / combinar (mesa, suelo, estaciones)</li>
+        <li><kbd>E</kbd> mantener: cortar en la tabla o lavar en el fregadero</li>
+      </ul>
+      <h3>Cómo se cocina</h3>
+      <ul class="how">
+        <li>🥬🍅 Corta en la tabla y ponlo en un plato.</li>
+        <li>🥩 Córtala, ponla en la sartén de la hornalla y sácala antes de que se queme.</li>
+        <li>🍞 El pan va directo al plato.</li>
+        <li>🍽️ Entrega en la zona verde. Los platos vuelven sucios: lávalos.</li>
+        <li>🗑️ La basura tira la comida, nunca el plato ni la sartén.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <script src="/vendor/phaser.min.js"></script>
+  <script src="/client.js"></script>
+</body>
+</html>

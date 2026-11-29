@@ -1,0 +1,17 @@
+{
+  "name": "cocina-caotica",
+  "version": "1.0.0",
+  "description": "Juego cooperativo de cocina online (HTML5 + Phaser 3 + Node/WebSocket)",
+  "main": "server/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node e2e/e2e.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "phaser": "3.90.0",
+    "ws": "8.18.3"
+  }
+}
